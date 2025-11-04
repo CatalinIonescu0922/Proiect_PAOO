@@ -1,0 +1,5 @@
+/home/cata/Desktop/Proiect_PAOO/build/CMakeFiles/paoo_core.dir
+/home/cata/Desktop/Proiect_PAOO/build/CMakeFiles/proiect_paoo.dir
+/home/cata/Desktop/Proiect_PAOO/build/CMakeFiles/test.dir
+/home/cata/Desktop/Proiect_PAOO/build/CMakeFiles/edit_cache.dir
+/home/cata/Desktop/Proiect_PAOO/build/CMakeFiles/rebuild_cache.dir
