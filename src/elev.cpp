@@ -8,14 +8,8 @@ Elev::Elev(const std::string& nume, int varsta, float medie_intrare)
     : nume(nume), varsta(varsta), medie_intrare(medie_intrare) {}
 
 
-int Elev::getVarsta() const {
-    return this->varsta;
-}
+int Elev::getVarsta() const { return this->varsta; }
 
-float Elev::getMedie() const {
-    return this->medie_intrare;
-}
+float Elev::getMedie() const { return this->medie_intrare; }
 
-const std::string& Elev::getNume() const {
-    return this->nume;
-}
+std::string Elev::getNume() const { return this->nume; }

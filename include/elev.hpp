@@ -9,7 +9,7 @@ class Elev {
         Elev();
         ~Elev() = default;
 
-        const std::string& getNume() const;
+        std::string getNume() const;
         int getVarsta() const;
         float getMedie() const;
 

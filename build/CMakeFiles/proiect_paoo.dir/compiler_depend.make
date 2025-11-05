@@ -56,7 +56,6 @@ CMakeFiles/proiect_paoo.dir/src/main.cpp.o: /home/cata/Desktop/Proiect_PAOO/src/
   /usr/include/c++/13/bits/stl_iterator_base_funcs.h \
   /usr/include/c++/13/bits/stl_iterator_base_types.h \
   /usr/include/c++/13/bits/stl_pair.h \
-  /usr/include/c++/13/bits/stl_relops.h \
   /usr/include/c++/13/bits/streambuf.tcc \
   /usr/include/c++/13/bits/streambuf_iterator.h \
   /usr/include/c++/13/bits/string_view.tcc \
@@ -96,7 +95,6 @@ CMakeFiles/proiect_paoo.dir/src/main.cpp.o: /home/cata/Desktop/Proiect_PAOO/src/
   /usr/include/c++/13/tuple \
   /usr/include/c++/13/type_traits \
   /usr/include/c++/13/typeinfo \
-  /usr/include/c++/13/utility \
   /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
@@ -239,6 +237,8 @@ CMakeFiles/proiect_paoo.dir/src/main.cpp.o: /home/cata/Desktop/Proiect_PAOO/src/
 
 /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h:
 
+/usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
+
 /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h:
@@ -262,12 +262,6 @@ CMakeFiles/proiect_paoo.dir/src/main.cpp.o: /home/cata/Desktop/Proiect_PAOO/src/
 /usr/include/x86_64-linux-gnu/bits/types/FILE.h:
 
 /usr/include/x86_64-linux-gnu/bits/stdio_lim.h:
-
-/usr/include/x86_64-linux-gnu/bits/select.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
-
-/usr/include/c++/13/bits/stl_relops.h:
 
 /usr/include/c++/13/bits/stl_construct.h:
 
@@ -368,12 +362,6 @@ CMakeFiles/proiect_paoo.dir/src/main.cpp.o: /home/cata/Desktop/Proiect_PAOO/src/
 /usr/include/x86_64-linux-gnu/bits/time64.h:
 
 /usr/include/c++/13/bits/basic_ios.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h:
-
-/usr/include/x86_64-linux-gnu/bits/setjmp.h:
-
-/home/cata/Desktop/Proiect_PAOO/src/main.cpp:
 
 /usr/include/x86_64-linux-gnu/bits/types/mbstate_t.h:
 
@@ -517,8 +505,6 @@ CMakeFiles/proiect_paoo.dir/src/main.cpp.o: /home/cata/Desktop/Proiect_PAOO/src/
 
 /usr/include/c++/13/typeinfo:
 
-/usr/include/c++/13/utility:
-
 /usr/include/c++/13/bits/streambuf.tcc:
 
 /usr/include/endian.h:
@@ -571,4 +557,12 @@ CMakeFiles/proiect_paoo.dir/src/main.cpp.o: /home/cata/Desktop/Proiect_PAOO/src/
 
 /usr/include/x86_64-linux-gnu/bits/locale.h:
 
+/usr/include/x86_64-linux-gnu/bits/select.h:
+
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h:
+
+/home/cata/Desktop/Proiect_PAOO/src/main.cpp:
+
+/usr/include/x86_64-linux-gnu/bits/setjmp.h:

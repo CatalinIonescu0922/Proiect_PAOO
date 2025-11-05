@@ -41,6 +41,5 @@ int main() {
 
     afiseazaCopieScoala(scoalaOras); // Extra copy inside the helper
 
-    std::cout << "\nLa finalul functiei main destructorul elibereaza memoria alocata dinamic.\n";
     return 0;
 }

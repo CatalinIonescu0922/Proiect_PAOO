@@ -8,9 +8,7 @@ School::School(const std::string& nume, const std::string& adresa, std::size_t c
       capacity(capacity ? capacity : 1),
       nume(nume),
       adresa(adresa),
-      elevi(new Elev[this->capacity]) {
-    std::cout << "Constructor: init scoala '" << this->nume << "' cu capacitate " << this->capacity << '\n';
-}
+      elevi(new Elev[this->capacity]) {}
 
 // Deep copy constructor to prevent double-free and dangling pointers.
 School::School(const School& other)
@@ -22,7 +20,6 @@ School::School(const School& other)
     for (std::size_t i = 0; i < numar_elevi; ++i) {
         elevi[i] = other.elevi[i];
     }
-    std::cout << "Copy constructor: duplicare scoala '" << nume << "' cu " << numar_elevi << " elevi\n";
 }
 
 // Move constructor transfers ownership to avoid expensive copies.
@@ -35,13 +32,9 @@ School::School(School&& other) noexcept
     other.numar_elevi = 0;
     other.capacity = 0;
     other.elevi = nullptr;
-    std::cout << "Move constructor: transfer proprietate scoala '" << nume << "'\n";
 }
 
-School::~School() {
-    delete[] elevi;
-    std::cout << "Destructor: eliberez elevii pentru scoala '" << nume << "'\n";
-}
+School::~School() { delete[] elevi; }
 
 bool School::adaugareElev(const Elev& elev){
     if (numar_elevi >= capacity) {
@@ -73,13 +66,9 @@ void School::printSchoala() const {
               << " (capacitate " << capacity << ", elevi inscrisi " << numar_elevi << ")\n";
 }
 
-const std::string& School::getNume() const {
-    return nume;
-}
+std::string School::getNume() const { return nume; }
 
-const std::string& School::getAdresa() const {
-    return adresa;
-}
+std::string School::getAdresa() const { return adresa; }
 
 std::size_t School::getNumarElevi() const {
     return numar_elevi;

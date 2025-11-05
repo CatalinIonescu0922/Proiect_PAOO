@@ -19,8 +19,8 @@ class School{
         void printareElevi() const;
         void printSchoala() const;
 
-        const std::string& getNume() const;
-        const std::string& getAdresa() const;
+        std::string getNume() const;
+        std::string getAdresa() const;
         std::size_t getNumarElevi() const;
         std::size_t getCapacity() const;
 
