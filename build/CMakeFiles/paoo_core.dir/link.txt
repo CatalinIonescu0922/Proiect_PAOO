@@ -1,2 +1,0 @@
-/usr/bin/ar qc libpaoo_core.a CMakeFiles/paoo_core.dir/src/elev.cpp.o CMakeFiles/paoo_core.dir/src/school.cpp.o
-/usr/bin/ranlib libpaoo_core.a

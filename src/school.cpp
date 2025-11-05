@@ -5,7 +5,7 @@
 
 School::School(const std::string& nume, const std::string& adresa, std::size_t capacity)
     : numar_elevi(0),
-      capacity(capacity ? capacity : 1),
+      capacity(capacity && capacity <= SCHOOL_MAX_SIZE ? capacity : SCHOOL_MAX_SIZE),
       nume(nume),
       adresa(adresa),
       elevi(new Elev[this->capacity]) {}

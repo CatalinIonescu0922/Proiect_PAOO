@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/proiect_paoo.dir/src/main.cpp.o -o proiect_paoo  libpaoo_core.a 
