@@ -3,43 +3,47 @@
 
 #include <iostream>
 
-// Helper that returns a School by value to illustrate move semantics.
-School creareScoalaTemporara() {
-    School scoala("Scoala Centrala", "Strada Lalelelor 12");
+// Returneaza o scoala nou infiintata; cand este atribuita declanseaza mutarea daca optimizerul nu aplica NRVO.
+School deschideScoalaSatelit() {
+    School scoala("Scoala Satelit Dimitrie Gusti", "Strada Lalelelor 12", 3);
     scoala.adaugareElev(Elev("Ana Pop", 12, 9.50f));
     scoala.adaugareElev(Elev("Mihai Ionescu", 13, 9.10f));
     scoala.adaugareElev(Elev("Ioana Stan", 12, 9.75f));
-    return scoala; // NRVO or move constructor if optimization is skipped
+    return scoala;
 }
 
-// Pass-by-value forces a copy so we can demonstrate why the deep copy is required.
-void afiseazaCopieScoala(School scoala) {
-    std::cout << "\n--- Copie de verificare ---\n";
+// Primeste prin valoare pentru a genera o copie completa folosind copy constructorul.
+void tiparesteSituatieInspectie(School scoala) {
+    std::cout << "\n[Raport trimis inspectoratului]\n";
     scoala.printSchoala();
     scoala.printareElevi();
 }
 
 int main() {
-    std::cout << "--- Demo gestiune elevi ---\n";
+    std::cout << "=== Biroul secretariatului - inceput de an scolar ===\n\n";
 
-    School scoalaOras("Scoala Gimnaziala Nr. 5", "Strada Principala 7", 5);
-    scoalaOras.adaugareElev(Elev("Matei Georgescu", 11, 8.80f));
-    scoalaOras.adaugareElev(Elev("Andreea Marin", 12, 9.30f));
+    School scoalaCartier("Scoala Gimnaziala Mircea Eliade", "Bulevardul Independentei 15", 5);
+    std::cout << "Secretara introduce elevii noi in catalog...\n";
+    scoalaCartier.adaugareElev(Elev("Ioana Marinescu", 10, 9.20f));
+    scoalaCartier.adaugareElev(Elev("Teodor Barbu", 11, 8.75f));
+    scoalaCartier.adaugareElev(Elev("Anca Dragnea", 10, 9.55f));
 
-    scoalaOras.printSchoala();
-    scoalaOras.printareElevi();
+    std::cout << "\nSituatia actuala a scolii din cartier:\n";
+    scoalaCartier.printSchoala();
+    scoalaCartier.printareElevi();
 
-    std::cout << "\n--- Construim din functie temporara (move constructor) ---\n";
-    School scoalaTemporara = creareScoalaTemporara();
-    scoalaTemporara.printSchoala();
-    scoalaTemporara.printareElevi();
+    std::cout << "\nInspectoratul solicita organizarea unei scoli satelit pentru copiii din cartierul vecin.\n";
+    School scoalaSatelit = deschideScoalaSatelit(); // move constructor daca nu intervine NRVO
+    scoalaSatelit.printSchoala();
+    scoalaSatelit.printareElevi();
 
-    std::cout << "\n--- Demonstram copie profunda ---\n";
-    School scoalaCopiata(scoalaOras);  // Copy constructor
-    scoalaCopiata.printSchoala();
-    scoalaCopiata.printareElevi();
+    std::cout << "\nDirectorul cere o copie a registrului pentru arhiva fizica.\n";
+    School copieRegistru(scoalaCartier);  // copy constructor
+    copieRegistru.printSchoala();
+    copieRegistru.printareElevi();
 
-    afiseazaCopieScoala(scoalaOras); // Extra copy inside the helper
+    tiparesteSituatieInspectie(scoalaCartier); // declanseaza o noua copiere
 
+    std::cout << "\nZiua s-a incheiat. Aplicatia inchide evidenta si obiectele elibereaza memoria.\n";
     return 0;
 }

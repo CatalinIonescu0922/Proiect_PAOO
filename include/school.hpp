@@ -15,6 +15,13 @@ class School{
         School(School&& other) noexcept;
         ~School();
 
+        // ITEM 10 & 11: Assignment operator that returns reference to *this
+        // and handles self-assignment properly
+        School& operator=(const School& rhs);
+        
+        // Move assignment operator (also follows Item 10)
+        School& operator=(School&& rhs) noexcept;
+
         bool adaugareElev(const Elev& elev); 
         void printareElevi() const;
         void printSchoala() const;
